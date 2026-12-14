@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap');
-
 * {
     box-sizing: border-box;
 }
@@ -376,7 +374,7 @@ footer {
 
 .card:nth-child(3) {
     background: #f3efe6;
-    color: #7c679e;
+    color: #735f95;
 }
 
 button.button {
